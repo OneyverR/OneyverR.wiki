@@ -4,6 +4,8 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
+[Home](./Home)
+
 [Explicación del proyecto](./Proyecto)
 
 [Arquitectura](./Arquitectura)
